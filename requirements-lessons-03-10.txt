@@ -1,0 +1,9 @@
+# Install into the existing working Lesson 1-2 .venv; these are supplemental.
+# Pin to tested versions after a successful GPU smoke test for your environment.
+peft
+trl
+datasets
+accelerate
+gradio
+# Optional 4-bit QLoRA on supported NVIDIA CUDA systems:
+# bitsandbytes
