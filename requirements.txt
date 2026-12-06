@@ -1,0 +1,4 @@
+# Starter Lesson 1 only. Training dependencies (datasets, trl, peft, etc.) will be added with their lessons.
+# This is a compatible installation range, not a fully locked environment.
+torch>=2.6,<3
+transformers>=4.45,<6

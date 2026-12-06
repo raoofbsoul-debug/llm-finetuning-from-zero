@@ -1,0 +1,18 @@
+# Local environments and Python caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+# Downloaded/generated artifacts (avoid committing model weights or baseline outputs)
+outputs/
+checkpoints/
+adapters/
+*.safetensors
+*.bin
+# Local settings and credentials
+.env
+.env.*
+!.env.example
+.ipynb_checkpoints/
+.DS_Store
